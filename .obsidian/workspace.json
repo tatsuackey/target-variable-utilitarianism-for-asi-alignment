@@ -4,11 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "2befcf57a733a015",
+        "id": "e92d5abb4a07e01d",
         "type": "tabs",
         "children": [
           {
-            "id": "6f975b9234a81b71",
+            "id": "040c5ac2c3c773a1",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -79,12 +79,12 @@
               "title": "ブックマーク"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "right": {
     "id": "f25c2f130196195e",
@@ -190,10 +190,25 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "6f975b9234a81b71",
+  "active": "040c5ac2c3c773a1",
   "lastOpenFiles": [
-    "超知能アライメントのための対象可変功利主義.pdf",
+    "対象可変功利主義のメタ適用.md",
     "超知能アライメントのための対象可変功利主義.md",
-    "無題のファイル.md"
+    "file:C:/(Study)/Target-Variable_Utilitarianism_for_ASI_Alignment_EN/LessWrong_First_Post_Paper_LLM2.md",
+    "シンギュラリティの3層分類と「寿命脱出誕生年（LEBY）」の定式化.md",
+    "対象可変功利主義.md",
+    "file:C:/(Study)/Target-Variable_Utilitarianism_for_ASI_Alignment_EN/LessWrong_First_Post_Paper_LLM.md",
+    "file:C:/(Study)/Target-Variable_Utilitarianism_for_ASI_Alignment_EN/LessWrong_First_Post_Paper_deepL.md",
+    "なぜ倫理学は迷走し、心優しいAIは人類を破滅に導くのか？.md",
+    "file:C:/(Study)/Target-Variable_Utilitarianism_for_ASI_Alignment_EN/Target-Variable_Utilitarianism_for_ASI_Alignment_EN.md",
+    "README.md",
+    "超知能アライメントのための対象可変功利主義 - コピー.md",
+    "Target-Variable_Utilitarianism_for_ASI_Alignment_EN_スラッシュバージョン.md",
+    "Target-Variable_Utilitarianism_for_ASI_Alignment_EN.md",
+    "無題のフォルダ",
+    "Target-Variable_Utilitarianism_for_ASI_Alignment_EN_Lesswrong.md",
+    "Target-Variable_Utilitarianism_for_ASI_Alignment_EN - コピー.md",
+    "超知能アライメントのための対象可変功利主義.pdf",
+    "Target-Variable Utilitarianism for ASI Alignment.md"
   ]
 }
