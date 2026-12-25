@@ -577,18 +577,21 @@ ASIといえどもランドアウアーの原理や光速度の制限下で稼�
 ## 関連リンク・ライセンス（Links & License）
 
 **関連論文シリーズ**
-* **主著論文（本稿）：** [https://doi.org/10.5281/zenodo.24299189](https://doi.org/10.5281/zenodo.24299189)
-* **法学論文：** （※公開先URL確定後に追記）
-* **経済論文：** （※公開先URL確定後に追記）
-* **物理論文：** （※公開先URL確定後に追記）
-* **メタ適用論文：** （※公開先URL確定後に追記）
-* **シンギュラリティ論文：** （※公開先URL確定後に追記）
+
+- **主著論文（tvu）：** [GitHub](https://github.com/tatsuackey/target-variable-utilitarianism-for-asi-alignment) / [DOI](https://doi.org/10.5281/zenodo.24299189)
+- **メタ適用論文（meta）：** https://github.com/tatsuackey/meta
+- **シンギュラリティ論文（singularity）：** https://github.com/tatsuackey/singularity
+- **法学論文（law）：** https://github.com/tatsuackey/law
+- **経済論文（economy）：** https://github.com/tatsuackey/economy
+- **物理論文（physics）：** https://github.com/tatsuackey/physics
+- **英語版主著：** https://github.com/tatsuackey/Target-Variable_Utilitarianism_for_ASI_Alignment_EN
 
 **著者・ライセンス**
-* **著者（Author）：** tatsuackey
-* **初出公開日（First Published）：** 2026年12月
-* **ライセンス（License）：** [CC BY 4.0（クリエイティブ・コモンズ 表示 4.0 国際ライセンス）](https://creativecommons.org/licenses/by/4.0/)
 
-本論文のテキスト・数式・概念を引用、参照、または共有する場合は、著者名（tatsuackey）および出典元（URLまたはDOI）を明記してください。
+- **著者（Author）：** Tatsuaki Sakamoto（tatsuackey）
+- **初出公開日（First Published）：** 2026年11月
+- **ライセンス（License）：** CC BY 4.0（クリエイティブ・コモンズ 表示 4.0 国際ライセンス）
+
+本論文のテキスト・数式・概念を引用、参照、または共有する場合は、著者名および出典元（URLまたはDOI）を明記してください。
 
 
